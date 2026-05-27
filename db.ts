@@ -1,0 +1,7 @@
+import mysql from "mysql2/promise";
+export const db = mysql.createPool({
+  host: "172.18.0.3",
+  user: "root",
+  password: "root",
+  database: "kampus"
+});
